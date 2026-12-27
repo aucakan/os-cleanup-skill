@@ -1,0 +1,12 @@
+{
+  "name": "os-cleanup-skill",
+  "displayName": "OS Cleanup Skill",
+  "version": "1.0.0",
+  "description": "Read-only OS residue auditor, APFS/Windows full-disk analyzer, and reversible cleanup planner for Windows and macOS.",
+  "suggestedPrompts": [
+    "Run a read-only full-disk and bloat analysis to show where disk space is going",
+    "Audit orphaned services, launchd jobs, registry/Library leftovers, and broken references",
+    "Hunt down every leftover trace of an uninstalled app and generate a reversible cleanup plan"
+  ],
+  "repository": "https://github.com/aucakan/os-cleanup-skill"
+}
