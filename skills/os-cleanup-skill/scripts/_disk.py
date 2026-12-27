@@ -657,7 +657,9 @@ def run_disk_analysis(
                 if entry.is_symlink():
                   continue
                 st = entry.stat(follow_symlinks=False)
-                if st.st_dev != root_dev:
+                # On Windows, DirEntry.stat() leaves st_dev=0 while os.lstat() populates VolumeSerialNumber;
+                # cross-volume NTFS mounts are still skipped via FILE_ATTRIBUTE_REPARSE_POINT below.
+                if root_dev and st.st_dev and st.st_dev != root_dev:
                   continue
                 attrs = getattr(st, "st_file_attributes", 0)
                 if attrs & getattr(stat, "FILE_ATTRIBUTE_REPARSE_POINT", 0x400):

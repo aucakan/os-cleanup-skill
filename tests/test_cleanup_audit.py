@@ -1254,7 +1254,7 @@ class ExtendedSafetyRegressionTests(unittest.TestCase):
     for win_p in (
         r"C:\PROGRA~1",
         r"C:\PROGRA~2",
-        r"C:\WINDOW~1",
+        r"C:\PROGRA~1\Common Files",
         r"C:\Users\JOHNDO~1",
         r"C:\Users\JOHNDO~1\AppData\Local",
         r"C:\Users\Public",
